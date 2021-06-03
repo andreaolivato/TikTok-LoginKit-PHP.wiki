@@ -61,3 +61,20 @@ Methods are simply to set and get the values provided by the APIs
 * getAvatar()
 * getAvatarLarger()
 * getDisplayName()
+
+## Class Video
+
+This class simply manages the structure of the Video returned from the APIs into an object
+
+Methods are simply to set and get the values provided by the APIs
+
+
+### Getters
+* getID()
+* getShareURL()
+* getCreateTime()
+* getCoverImageURL()
+* getVideoDescription()
+* getDuration()
+* getHeight()
+* getWidth()
